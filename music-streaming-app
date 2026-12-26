@@ -1,0 +1,70 @@
+print("WELCOME TO MUSIC STREAMING APP")
+songs = [
+    "Perfect - Ed Sheeran",
+    "Shape of You - Ed Sheeran",
+    "Believer - Imagine Dragons",
+    "Unstoppable - Sia",
+    "Memories - Maroon 5"
+]
+playlist = []
+while True:
+    print("\n1. View Songs")
+    print("2. Play Song")
+    print("3. View Playlist")
+    print("4. Exit")
+    choice = input("Enter your choice: ")
+    if choice == "1":
+        print("\nAvailable Songs:")
+        for i, song in enumerate(songs, 1):
+            print(i, song)
+    elif choice == "2":
+        for i, song in enumerate(songs, 1):
+            print(i, song)
+        number = int(input("Enter song number: "))
+        if 1 <= number <= len(songs):
+            song = songs[number - 1]
+            print("Now Playing:", song)
+            playlist.append(song)
+        else:
+            print("Invalid song number!")
+    elif choice == "3":
+        print("\nYour Playlist:")
+        for song in playlist:
+            print(song)
+        if not playlist:
+            print("Playlist is empty!")
+    elif choice == "4":
+        print("Thank you for using Music App!")
+        break
+    else:
+        print("Invalid choice!")
+
+        OUTPUT:
+        WELCOME TO MUSIC STREAMING APP
+
+1. View Songs
+2. Play Song
+3. View Playlist
+4. Exit
+
+Enter your choice: 1
+
+Available Songs:
+1 Perfect - Ed Sheeran
+2 Shape of You - Ed Sheeran
+3 Believer - Imagine Dragons
+4 Unstoppable - Sia
+5 Memories - Maroon 5
+
+Enter your choice: 2
+
+Enter song number: 1
+Now Playing: Perfect - Ed Sheeran
+
+Enter your choice: 3
+
+Your Playlist:
+Perfect - Ed Sheeran
+
+Enter your choice: 4
+Thank you for using Music App!
